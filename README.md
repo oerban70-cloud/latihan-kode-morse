@@ -8,7 +8,7 @@ cepat lupa; dengan alat ini, jarimu belajar lewat bunyi dan huruf yang
 langsung tampil.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/y3tFKr1eeSE
 
 ## Komponen
 
